@@ -17,3 +17,4 @@ onlyBuiltDependencies:
   - better-sqlite3
   - puppeteer
   - sharp
+trustLockfile: true
